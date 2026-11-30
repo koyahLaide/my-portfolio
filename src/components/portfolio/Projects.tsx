@@ -36,7 +36,7 @@ const projects: Project[] = [
   {
     title: "AI Voice Agent Demo",
     description:
-      "A browser based voice agent you can actually talk to. Press Start call, allow the microphone, and the transcript streams while the agent speaks. Built with Next.js and the Vapi Web SDK over WebRTC.",
+      "A browser based AI voice agent built with Next.js and the Vapi Web SDK over WebRTC. It is deployed over HTTPS and wired for press-to-talk: press Start call, allow the microphone, and the transcript streams as the agent replies.",
     tags: ["Next.js 14", "TypeScript", "Vapi", "WebRTC", "Tailwind"],
     status: "Completed" as const,
     gradient: "from-rose-500/20 to-pink-600/20",
@@ -196,7 +196,7 @@ export default function Projects() {
                     <Button size="sm" className="gap-1.5" asChild>
                       <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
                         <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M13 3l8 8-8 8" /><path d="M21 11H9" /></svg>
-                        Live demo
+                        Open demo
                       </a>
                     </Button>
                   )}
