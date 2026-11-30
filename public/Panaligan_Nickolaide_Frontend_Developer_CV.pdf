@@ -1,519 +1,74 @@
-%PDF-1.3
-%âãÏÓ
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/PageMode /UseNone
-/Pages 2 0 R
-/Type /Catalog
+/F1 2 0 R /F2 3 0 R
 >>
 endobj
 2 0 obj
 <<
-/Count 1
-/Kids [ 3 0 R ]
-/Type /Pages
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Contents 4 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Parent 2 0 R
-/Resources <<
-/Font 5 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
-/Length 10924
->>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 57.02362 784.378 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 4 Tm /F2 22 Tf 26 TL (NICKOLAIDE ANDREY G. PANALIGAN) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 769.378 cm
-q
-.266667 .266667 .266667 rg
-BT 1 0 0 1 0 3 Tm /F1 12 Tf 15 TL (Frontend Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 765.378 cm
-Q
-q
-1 0 0 1 57.02362 753.778 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F1 8.9 Tf .266667 .266667 .266667 rg (Phone: \(+63\) 956 147 7530  ) Tj (|) Tj (  Email: panaligan.nickolaideandrey18@gmail.com) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 742.178 cm
-q
-.266667 .266667 .266667 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.9 Tf 11.6 TL (Portfolio: https://nickolaide-portfolio.vercel.app/) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 730.578 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F1 8.9 Tf .266667 .266667 .266667 rg (GitHub: https://github.com/koyahLaide  ) Tj (|) Tj (  Trece Martires City, Cavite, Philippines) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 711.578 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (PROFESSIONAL SUMMARY) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 709.778 cm
-q
-.8 w
-1 J
-.066667 .066667 .066667 RG
-n 0 0 m 481.2283 0 l S
-Q
-Q
-q
-1 0 0 1 57.02362 670.978 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 25.9 Tm /F1 8.9 Tf 11.6 TL (4th-year Information Technology student with a strong focus on frontend web development. Experienced in building) Tj T* (responsive, user-friendly web applications with HTML, CSS, JavaScript, and React.js. Passionate about improving UI/UX) Tj T* (and continuously developing real-world coding skills.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 651.978 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (EDUCATION) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 650.178 cm
-q
-.8 w
-1 J
-.066667 .066667 .066667 RG
-n 0 0 m 481.2283 0 l S
-Q
-Q
-q
-1 0 0 1 57.02362 634.578 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 2.7 Tm /F2 8.9 Tf 11.6 TL (Bachelor of Science in Information Technology) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 622.978 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F1 8.9 Tf .266667 .266667 .266667 rg (Cavite State University \226 Main Campus, Indang  ) Tj (|) Tj (  2023 \226 Present \(Expected 2027\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 618.978 cm
-Q
-q
-1 0 0 1 57.02362 607.378 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F2 8.9 Tf .066667 .066667 .066667 rg (ICT Strand, Senior High School) Tj /F1 8.9 Tf ( \226 Graduated with Honors) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 595.778 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F1 8.9 Tf .266667 .266667 .266667 rg (Notre Dame of Trece Martires  ) Tj (|) Tj (  2021 \226 2023) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 576.778 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (EXPERIENCE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 574.978 cm
-q
-.8 w
-1 J
-.066667 .066667 .066667 RG
-n 0 0 m 481.2283 0 l S
-Q
-Q
-q
-1 0 0 1 57.02362 559.378 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F2 8.9 Tf .066667 .066667 .066667 rg (Frontend Developer Intern) Tj /F1 8.9 Tf (  ) Tj (|) Tj (  Layerflow) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 547.778 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F1 8.9 Tf .266667 .266667 .266667 rg (May 2026 \226 October 2026) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 536.178 cm
-q
-.266667 .266667 .266667 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.9 Tf 11.6 TL (Technologies: React, Next.js, TypeScript, Tailwind CSS, shadcn/ui) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 512.978 cm
-q
-BT 1 0 0 1 2 14.3 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 14.3 Tm /F1 8.9 Tf 11.6 TL (Designed and built 8 fully-wired dashboard UI tabs from scratch, including loading skeletons and empty states,) Tj T* (replacing hardcoded mock data with live, real-time data) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 488.778 cm
-q
-BT 1 0 0 1 2 14.3 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 14.3 Tm /F1 8.9 Tf 11.6 TL (Designed a Customer Journey Timeline UI for the customer profile view, with a vertical event layout and synced tab) Tj T* (state) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 476.178 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Shipped a full brand design system across the product's UI) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 463.578 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Supported backend integration work, including new API routes and security hardening) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 450.978 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Contributed to a shared production codebase alongside 11 other contributors using Git and GitHub) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 444.978 cm
-Q
-q
-1 0 0 1 57.02362 433.378 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F2 8.9 Tf .066667 .066667 .066667 rg (Developer) Tj /F1 8.9 Tf (  ) Tj (|) Tj (  Academic Research Group, Cavite State University) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 421.778 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F1 8.9 Tf .266667 .266667 .266667 rg (February 2026 \226 Present) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 410.178 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Built responsive front-end interfaces using HTML, CSS, and JavaScript) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 397.578 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Integrated frontend with backend database functionality) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 384.978 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Collaborated on modular feature development for system performance) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 378.978 cm
-Q
-q
-1 0 0 1 57.02362 367.378 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F2 8.9 Tf .066667 .066667 .066667 rg (Work Immersion Intern) Tj /F1 8.9 Tf (  ) Tj (|) Tj (  Barangay Hall of Cabuco, Trece Martires City) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 355.778 cm
-q
-.266667 .266667 .266667 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.9 Tf 11.6 TL (May 2023) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 344.178 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Assisted in optimizing data entry workflows for faster processing) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 331.578 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Digitized and managed pension records with improved data accuracy) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 325.578 cm
-Q
-q
-1 0 0 1 57.02362 306.578 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (PROJECTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 304.778 cm
-q
-.8 w
-1 J
-.066667 .066667 .066667 RG
-n 0 0 m 481.2283 0 l S
-Q
-Q
-q
-1 0 0 1 57.02362 289.178 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F2 8.9 Tf .066667 .066667 .066667 rg (Personal Portfolio Website) Tj /F1 8.9 Tf (  ) Tj (|) Tj (  Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 277.578 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F1 8.9 Tf .266667 .266667 .266667 rg (Live: https://nickolaide-portfolio.vercel.app/  ) Tj (|) Tj (  Repo: https://github.com/koyahLaide/my-portfolio) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 265.978 cm
-q
-.266667 .266667 .266667 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.9 Tf 11.6 TL (Technologies: React, TypeScript, CSS, Vercel) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 254.378 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Designed and built a responsive portfolio showcasing my projects, skills, and experience) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 241.778 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Developed with React and TypeScript, styled with CSS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 229.178 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Deployed to production on Vercel from a GitHub repository) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 223.178 cm
-Q
-q
-1 0 0 1 57.02362 211.578 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F2 8.9 Tf .066667 .066667 .066667 rg (Capstone Research Project) Tj /F1 8.9 Tf (  ) Tj (|) Tj (  Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 199.978 cm
-q
-.266667 .266667 .266667 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.9 Tf 11.6 TL (Technologies: HTML, CSS, JavaScript, React.js, MySQL) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 188.378 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Developed a web-based system for managing facility service requests) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 175.778 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Designed a responsive UI and connected it to a database) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 163.178 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 12 2.7 Tm /F1 8.9 Tf 11.6 TL (Improved request tracking and user interaction) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 144.178 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 142.378 cm
-q
-.8 w
-1 J
-.066667 .066667 .066667 RG
-n 0 0 m 481.2283 0 l S
-Q
-Q
-q
-1 0 0 1 57.02362 126.778 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F2 8.9 Tf .066667 .066667 .066667 rg (Languages:) Tj /F1 8.9 Tf ( HTML, CSS, JavaScript, TypeScript) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 115.178 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F2 8.9 Tf .066667 .066667 .066667 rg (Frameworks / Libraries:) Tj /F1 8.9 Tf ( React.js, Next.js, Tailwind CSS, shadcn/ui) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 103.578 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F2 8.9 Tf .066667 .066667 .066667 rg (Database:) Tj /F1 8.9 Tf ( MySQL) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 91.97795 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F2 8.9 Tf .066667 .066667 .066667 rg (Tools:) Tj /F1 8.9 Tf ( Git, GitHub, Vercel) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 80.37795 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.6 TL /F2 8.9 Tf .066667 .066667 .066667 rg (Other:) Tj /F1 8.9 Tf ( Responsive Web Design, UI/UX Design, REST API Integration) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 61.37795 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (REFERENCES) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 59.57795 cm
-q
-.8 w
-1 J
-.066667 .066667 .066667 RG
-n 0 0 m 481.2283 0 l S
-Q
-Q
-q
-1 0 0 1 57.02362 43.97795 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.9 Tf 11.6 TL (Character references available upon request.) Tj T* ET
-Q
-Q
- 
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
 
-endstream
+>> 
+  /Type /Page
+>>
 endobj
 5 0 obj
 <<
-/F1 6 0 R
-/F2 7 0 R
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
 >>
 endobj
 6 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/Author (Nickolaide Andrey G. Panaligan) /CreationDate (D:20261130112659+08'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261130112659+08'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Nickolaide Andrey G. Panaligan - Frontend Developer CV) /Trapped /False
 >>
 endobj
 7 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
 >>
 endobj
 8 0 obj
 <<
-/Author (Nickolaide Andrey G\056 Panaligan)
-/CreationDate (D\07220261015091233\05300\04700\047)
-/Creator (\050unspecified\051)
-/Keywords ()
-/ModDate (D\07220261015091233\05300\04700\047)
-/Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (\050unspecified\051)
-/Title (Nickolaide Andrey G\056 Panaligan \055 Frontend Developer CV)
-/Trapped /False
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3125
 >>
+stream
+Gau`V>BALj&q801kXT8%b=LFeZioEB"CI2*aZ3@M)8lLg9,aAKa:>3Jn_63Z5d=`?cCVONQ.R4VY?ue84nqjm+5cu8`W5JIE,tB!+2E+*Ibh'BGR49<S%mkUX!\i<BXQT$]A72]-h*+qGsfj6i+N#]EA\TRGZ4Zo3@\^h5t@8ohP[D_GAu,gmcE+rs"AWc_0,LX3ukp%?G;-`<uCsqjSaWo5K[fm]]L9'^=T_if*9ag'pO'JA>4?)Ker_D,FNT6PgsH5AGmVpn;LeimfdeeM/%AXP#\F`8(S-:n5HhYqKK8hpD,fL-@1hMX]5C\gnXo'rrDmM'@A8)/7F[.Zc#L)GV:9gVOSr2`Ku&N5BD.j$YA\S\_ci@Hi13J^8,jZa3h:oH6sj[:LTr>R[p%?Cc".IMg)i>Y!O1T/58p1g=5Con8]&R(]$K_fr-YBHBD"E"Xj%baVI7llBs<GMME0(R*n=k%!k5n/'qc:6LtOh017)6<$XSI.df5fMXPLoOkRNfPK\@Bk3BTD)@`i'R:12aERDJqb9a.@C@27&;"n/*,$*<Rj!A=F#0BQ=Qt[]W)"V^/a@OUCOQh/8'+L#d4(.h26=:9Z)<MgpPHt<&O*h"-Mi&@DpRqNqi?<FYngT@t-Fnr0,+07U*2.:LR:P:X]p`S=*REs6Bs]]e@:hnO1tlJ@p4r1W&E>G_<T#*K@&$PT<*'(K)f@VC[J)Pr)SiWe5Jf5^2NbNS&Z85bTNnuISD=+SQ;/M0;0A#^1=&e\8p>SZE>BQZ8eo_uUbcQU,)S/%)2C[sIiPmd]RP+Zl]*^XcK"5Af@jH<l@ja4b#Qd1GfRZ)R\rEr?kf'.:f+U@go3dq.+O)iiX;/Y&SYYV,>Ac]9ec>l6[Z^U&2Xu>W)A\qBqA=$[4+Jh56Y[r%;PV$CJ5jCbe#+BZqt8$iL?s][ncUKN`TMcs7@nXr@8p1oYtR1_RunaLaN7PrB\XDkj=(gO]D4j@agj0VDb2\,*fKn1op"Nnb/g/MSg<i3Q:qg?/+@Ahl973G%oK?GP6*rp/M(`\plO"?hX?Ao36@@G+dC%F/tps1a\FK.X>XsO=e#37Inj*9s_Q/RD!n)5Kerm[NpVdX_Y+,/LRJ.^#Ba[W#_Igc\8O,/9l>Qb@:].q)9dd'c8T&?Bibjp&pEXSRi.D[U@Q<3QZtR2_4uhD;k#A<RsRu=,fh,AN%B8o33ef31de-/H<aXSf2dl1GMZ:5ZGLT;DbahQ:K?np^siY$<*6B-Bb>WepGb[OqC(#OG/SVE)FHG(Iks7l&fMWg<LqGM.YsF*iGGt%oJcq8mIWN/>T0[GVkQb8r@2)O5`"&@#bYX)=#QM!CuT<]ng9<:%I3,7Hij$Q8*"48"$E204Bg^8(c[[s,\3c00"X(6cc)[&TN%,r39/,"B`Q!;KW*J2lt%3>8$Ih1UEodIgj6KPK'q(^Jq8g9:fKcq#,)Uif+&?j_04)ST+u_'MPHk@p;4$6;')Y@pl!n=_<&5Y*e@F[\X,3*SB7)oUF#d1i4UbI`B$+;;YXm7X7W)2]=YaiB>^]JQ6]m/GiqhF'hC,_B5Iu4TL2@j;&XO%s(0M9c--Mg[oMj%;iM^%mU*(Tfjt,8ka7\<D2U[;.9BN'f!"[&3OA=2Mi#hZPcI<Gc&Eh.ao-$O!?Sn@nP%^3Pp$Vc4b)r2gt_T[ua*@05%[%R6>,dDTJ\;(*V9)$lf"]JUN9sdpcp7endA>Dq#:7O*A27S53,0<138WD44C:]hEUa1KE9L#2)ZoG+:QF^nG?kj@']Gjq#Ugbm`Sg%CreC.]*YUi5W^mb\0t[$hP)u)%=a[`1V]NqiW2n[qG2KJ92La4D2o)r5OQR#\V^+B0+'K[kr=JdTVoO7#RIOOG03J@HZP#!Es<TG:XjH!UU])W\B6=!hN)/[A!%+;U$3Y`"*9%#<VT"S)g9ECth@fm&5&1V>.^1;g#PJ[<AV#%0+Teki-!BBtI$".CN@<4/((Z?l4'g3CI<*b\&7+Adk:i*=G1ngI##L<n$YI`N1jM(Ku2nFgRO9CedsK'9b*eJ#T<G"c-GqE/Rt;7?EL3kY?q'X(9f-$u4BQ=!.=Qn]6!%4kQ>6LLHr>JBq,$IWsrXgG9noB?3&Gc!%1DgZdb&+aJldJ$U>H+I.s)WH=*#.Z`8,/23oKjYIoqGUiHh(n[Aa1^C)J^?PLPd;S?ppR.iZ^@2Gfc9>7lQ^`!`a%=XW+,YB8%b@pC_p05fNn>]PRKDW6EA&1'>,\OH2OL4N]kfDGL=F@\Q^pF?o1BJY(Gj1%_2AT8N(d=l_M+Z[JDrFtHW!THV_$pHp8>*_*G<;n!ZLsQWI.Bq47a_`\[s!mg?hsVa?H9B&Im=n-`rUc5`!?g@CEbU6jcl;&Om9FoFQ'd.n7nh\5G`p`aa>21g1qhG$oY.f_j`uO61![;i*le2n'l4X]OfEc?L8LV/:B>S(_B$p;;-&9m[dE$euI,BFc1:EKicW.m"4Y!h#*E@!6_R+;N=!i\n?]Y!,Y=_?"7!8KLq$Y>J5511>T$6m0]e6?uG]%iVkC_0JW*hfhZbU8f:g2hsCF_>1#!IpVi6lb/]hC_f%]^ffcA$Jq)N*\1#tCG4Zq0-:eseG7'VC@8h,:a>u,"cY*ZI!tPGZo6Ra2>dYoD0E,F0bZ79GWBB(?:MmIHO)XIP@(jm@6#oV=#MqZlsA@[Dh8QqV5_;VVDY<\G#]["e,#=:e733iWA:Um-.b&+?<2USpAUQ5K42CPG-e^3XMDeqoZ,=X:93nWe+k>a);X*igV.J]K@;A``Yu_\N.lkl%*1r]d'r"ak<.5=9/+-6Gbph7ZmRM,UY>gNDN>HXm3o?t1DUoEV_O/O,l5h?KSo;>j`Ad.52K4;a;VX@[lZ6T5jYkOep-.U3VkQL%\:S_pH/8u0"uh@\V2WLbqN\M4NB`q2ki3!eu;,]s!l!]`joP5VgUr;-SQ5J`RKX4%@fA0g!=$@Fdg6RXl^"V4'SQGl2I."DGXj6@S(&Y,IAB4Iq?S"L\)b`p@lNmY@rhiY$M3r#!WLWMZ"=3qQHCfBPah3#+MY)pU0>gWbp#YS,R^5L+^3rZZYFY9Rm%IT&,&2HkFJXca]\b#\W'#bV1r3397&A.2hbBr@SJjq&`_I/QD~>endstream
 endobj
 xref
 0 9
 0000000000 65535 f 
-0000000015 00000 n 
-0000000083 00000 n 
-0000000142 00000 n 
-0000000341 00000 n 
-0000011318 00000 n 
-0000011359 00000 n 
-0000011466 00000 n 
-0000011578 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000930 00000 n 
+0000000989 00000 n 
 trailer
 <<
+/ID 
+[<0be3172ac46a7db79fccb3772f397a7a><0be3172ac46a7db79fccb3772f397a7a>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
 /Size 9
-/Root 1 0 R
-/Info 8 0 R
-/ID [ <3caccc41db5fd393d3150df3cd7e4eda> <3caccc41db5fd393d3150df3cd7e4eda> ]
 >>
 startxref
-11961
+4205
 %%EOF
