@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Mail } from "lucide-react";
+import { Mail, FileDown } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -44,6 +44,19 @@ export default function Contact() {
             <div className="min-w-0">
               <div className="text-xs text-muted-foreground font-medium">Email</div>
               <div className="text-sm font-medium truncate">panaligannickolaideandrey18@gmail.com</div>
+            </div>
+          </a>
+          <a
+            href="/Panaligan_Nickolaide_Frontend_Developer_CV.pdf"
+            download
+            className="flex items-center gap-4 p-4 rounded-xl border border-border hover:border-primary/30 transition-colors group"
+          >
+            <div className="p-2.5 rounded-lg bg-primary/10 group-hover:bg-primary/20 transition-colors">
+              <FileDown className="h-5 w-5 text-primary" />
+            </div>
+            <div className="min-w-0">
+              <div className="text-xs text-muted-foreground font-medium">CV (PDF)</div>
+              <div className="text-sm font-medium">Download the one page CV</div>
             </div>
           </a>
           <a
