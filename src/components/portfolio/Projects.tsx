@@ -24,6 +24,7 @@ type Project = {
   privateNote?: string;
   isPrivate?: boolean;
   githubUrl?: string;
+  liveUrl?: string;
   details?: {
     highlights: string[];
     images: string[];
@@ -32,6 +33,26 @@ type Project = {
 };
 
 const projects: Project[] = [
+  {
+    title: "AI Voice Agent Demo",
+    description:
+      "A browser based voice agent you can actually talk to. Press Start call, allow the microphone, and the transcript streams while the agent speaks. Built with Next.js and the Vapi Web SDK over WebRTC.",
+    tags: ["Next.js 14", "TypeScript", "Vapi", "WebRTC", "Tailwind"],
+    status: "Completed" as const,
+    gradient: "from-rose-500/20 to-pink-600/20",
+    githubUrl: "https://github.com/koyahLaide/voice-agent-demo",
+    liveUrl: "https://voice-agent-demo-azure.vercel.app",
+    details: {
+      highlights: [
+        "Built the call state machine and event wiring for a Vapi WebRTC session: call start and end, speech start and end, live input and output volume, and a clean teardown on unmount",
+        "Configured the assistant inline (OpenAI gpt-4o-mini, ElevenLabs voice, Deepgram nova-2 transcription) so the demo runs with no dashboard state to manage",
+        "Streamed the transcript as partial and final turns, with interrupting the agent mid reply ending its speech",
+        "Handled microphone permission and missing-device cases up front, and made every error state tell the visitor what to do next",
+        "Deployed on Vercel over HTTPS, because browsers only allow microphone access on a secure origin",
+      ] as string[],
+      images: [] as string[],
+    },
+  },
   {
     title: "Mvolo Dashboard — Organic Intelligence",
     description:
@@ -167,6 +188,15 @@ export default function Projects() {
                       <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
                       <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                       View on GitHub
+                      </a>
+                    </Button>
+                  )}
+
+                  {project.liveUrl && (
+                    <Button size="sm" className="gap-1.5" asChild>
+                      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+                        <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M13 3l8 8-8 8" /><path d="M21 11H9" /></svg>
+                        Live demo
                       </a>
                     </Button>
                   )}

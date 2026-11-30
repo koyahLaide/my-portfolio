@@ -42,3 +42,6 @@ next-env.d.ts
 
 # debug
 debug.log
+
+# nested demo repo
+/voice-agent-demo/
