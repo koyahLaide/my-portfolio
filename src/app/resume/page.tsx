@@ -84,6 +84,7 @@ const projects: ResumeProject[] = [
     title: "CvSU Facility Services and Maintenance Request System",
     tech: "React, JavaScript, CSS",
     desc: "A system designed for CvSU university facility maintenance and service requests. Built with React for a responsive, user-friendly experience.",
+    links: [{ href: "https://cvsu-facility-system.vercel.app", label: "Demo", kind: "live" }],
   },
   {
     title: "Personal Portfolio Website",

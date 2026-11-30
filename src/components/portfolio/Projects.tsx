@@ -105,6 +105,7 @@ const projects: Project[] = [
     status: "Ongoing" as const,
     gradient: "from-emerald-500/20 to-teal-600/20",
     githubUrl: "https://github.com/koyahLaide/CvSU-Facility-Services-and-Maintenance-Request-System",
+    liveUrl: "https://cvsu-facility-system.vercel.app",
     isPrivate: true,
     privateNote: "Private repository — capstone project",
     details: {
