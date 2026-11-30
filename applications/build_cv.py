@@ -94,9 +94,9 @@ def build():
         Paragraph("PROFESSIONAL SUMMARY", section),
         Paragraph(
             "4th-year Information Technology student with a strong focus on frontend web development. "
-            "Experienced in building responsive, user-friendly web applications with HTML, CSS, "
-            "JavaScript, and React.js. Passionate about improving UI/UX and continuously developing "
-            "real-world coding skills.",
+            "Experienced in building responsive, user-friendly web applications with Next.js, "
+            "TypeScript, Prisma, and SQLite. Passionate about improving UI/UX and continuously "
+            "developing real-world coding skills.",
             body,
         ),
         Paragraph("EDUCATION", section),
@@ -197,7 +197,7 @@ def build():
         Paragraph("SKILLS", section),
         Paragraph("Languages: HTML, CSS, JavaScript, TypeScript", skills),
         Paragraph("Frameworks / Libraries: React.js, Next.js, Tailwind CSS, shadcn/ui", skills),
-        Paragraph("Database: MySQL", skills),
+        Paragraph("Database: SQLite, Prisma ORM", skills),
         Paragraph("Tools: Git, GitHub, Vercel", skills),
         Paragraph(
             "Other: Responsive Web Design, UI/UX Design, REST API Integration", skills
