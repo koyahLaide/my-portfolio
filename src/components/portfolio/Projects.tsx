@@ -112,7 +112,7 @@ const projects: Project[] = [
       highlights: [
         "Built a role-based system with four dashboards (Student, Faculty, GSO Staff, Admin) around a 7-stage report lifecycle, from submission through review to resolution",
         "Built a personnel scheduling feature with a weekly calendar view and server-side double-booking prevention for maintenance worker assignments",
-        "Led a full authorization audit across all 19 API routes, fixing 2 critical and 2 high-severity access-control bugs, then verified every role's flow against the live dev database",
+        "Led a full authorization audit across all 12 API route handlers, fixing 2 critical and 2 high-severity access-control bugs, then verified every role's flow against the live dev database",
         "Implemented report CRUD with image and letter uploads, threaded internal and public comments, full status-change history, anonymous reporting, and an estimated resolution date",
         "Added an in-app notification center for report updates and assignments, plus an audit log that records who changed what",
         "Wired an AI assistant chatbot that answers reporting questions, persisting each chat session and its messages in the database",
