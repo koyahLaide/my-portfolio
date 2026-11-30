@@ -100,8 +100,8 @@ const projects: Project[] = [
   {
     title: "CvSU Facility Services and Maintenance Request System",
     description:
-      "A capstone ticketing system for CvSU's General Services Office. Reports move through a 7-stage review-and-repair workflow across four role-based dashboards — Student, Faculty, GSO Staff, and Admin — built with Next.js, Prisma, and Supabase.",
-    tags: ["Next.js", "Prisma", "Supabase", "NextAuth", "Tailwind"],
+      "A capstone ticketing system for CvSU's General Services Office. Reports move through a 7-stage review and repair workflow across four role-based dashboards (Student, Faculty, GSO Staff, and Admin), built with Next.js, Prisma, SQLite, and NextAuth.",
+    tags: ["Next.js", "TypeScript", "Prisma", "SQLite", "NextAuth", "Tailwind"],
     status: "Ongoing" as const,
     gradient: "from-emerald-500/20 to-teal-600/20",
     githubUrl: "https://github.com/koyahLaide/CvSU-Facility-Services-and-Maintenance-Request-System",
@@ -113,7 +113,9 @@ const projects: Project[] = [
         "Built a role-based system with four dashboards (Student, Faculty, GSO Staff, Admin) around a 7-stage report lifecycle, from submission through review to resolution",
         "Built a personnel scheduling feature with a weekly calendar view and server-side double-booking prevention for maintenance worker assignments",
         "Led a full authorization audit across all 19 API routes, fixing 2 critical and 2 high-severity access-control bugs, then verified every role's flow against the live dev database",
-        "Implemented report CRUD with image/document uploads, threaded internal + public comments, full status-change history, and post-resolution feedback ratings",
+        "Implemented report CRUD with image and letter uploads, threaded internal and public comments, full status-change history, anonymous reporting, and an estimated resolution date",
+        "Added an in-app notification center for report updates and assignments, plus an audit log that records who changed what",
+        "Wired an AI assistant chatbot that answers reporting questions, persisting each chat session and its messages in the database",
       ] as string[],
       images: [
         "/cvsu-gso-dashboard.png",
