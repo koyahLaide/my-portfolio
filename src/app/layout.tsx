@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "@/components/portfolio/ThemeProvider";
+import profile from "@/data/profile.json";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,10 +15,33 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const title = `${profile.displayName} | ${profile.role}`;
+
 export const metadata: Metadata = {
-  title: "Nickolaide Andrey Panaligan | Frontend Developer",
-  description: "Frontend Developer & 4th Year IT Student. I build responsive and user-friendly web applications using React and modern web technologies.",
+  metadataBase: new URL(profile.portfolio),
+  title: {
+    default: title,
+    template: `%s | ${profile.displayName}`,
+  },
+  description: profile.seoDescription,
+  applicationName: `${profile.displayName} Portfolio`,
+  authors: [{ name: profile.displayName, url: profile.portfolio }],
+  creator: profile.displayName,
+  alternates: { canonical: "/" },
   icons: { icon: "/application.jpg" },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: profile.portfolio,
+    siteName: profile.displayName,
+    title,
+    description: profile.seoDescription,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description: profile.seoDescription,
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

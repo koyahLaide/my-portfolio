@@ -5,6 +5,7 @@ reproduces its layout (Helvetica, A4, 57pt side margins) and keeps it on a
 single page. Run it with: python applications/build_cv.py
 """
 
+import json
 from pathlib import Path
 
 from reportlab.lib.enums import TA_LEFT
@@ -12,7 +13,12 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import BaseDocTemplate, Frame, PageTemplate, Paragraph, Spacer
 
-OUT = Path(__file__).resolve().parent.parent / "public" / "Panaligan_Nickolaide_Frontend_Developer_CV.pdf"
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "public" / "Panaligan_Nickolaide_Frontend_Developer_CV.pdf"
+
+# Single source of truth for identity, summary and skills. The same file is
+# imported by the homepage and the resume page, so the CV cannot drift from them.
+PROFILE = json.loads((ROOT / "src" / "data" / "profile.json").read_text(encoding="utf-8"))
 
 MARGIN_X = 57
 MARGIN_TOP = 28
@@ -80,23 +86,20 @@ def build():
     doc.addPageTemplates([PageTemplate(id="main", frames=[frame])])
 
     story = [
-        Paragraph("NICKOLAIDE ANDREY G. PANALIGAN", name),
+        Paragraph(PROFILE["name"].upper(), name),
         Paragraph("Frontend Developer", subtitle),
         Paragraph(
-            "Phone: (+63) 956 147 7530 &nbsp;|&nbsp; Email: panaligan.nickolaideandrey18@gmail.com",
+            f'Phone: {PROFILE["phone"]} &nbsp;|&nbsp; Email: {PROFILE["email"]}',
             contact,
         ),
-        Paragraph("Portfolio: https://nickolaide-portfolio.vercel.app/", contact),
+        Paragraph(f'Portfolio: {PROFILE["portfolio"]}', contact),
         Paragraph(
-            "GitHub: https://github.com/koyahLaide &nbsp;|&nbsp; Trece Martires City, Cavite, Philippines",
+            f'GitHub: {PROFILE["github"]} &nbsp;|&nbsp; {PROFILE["location"]}',
             contact,
         ),
         Paragraph("PROFESSIONAL SUMMARY", section),
         Paragraph(
-            "4th-year Information Technology student with a strong focus on frontend web development. "
-            "Experienced in building responsive, user-friendly web applications with Next.js, "
-            "TypeScript, Prisma, and SQLite. Passionate about improving UI/UX and continuously "
-            "developing real-world coding skills.",
+            PROFILE["summary"],
             body,
         ),
         Paragraph("EDUCATION", section),
@@ -186,7 +189,7 @@ def build():
         ),
         Spacer(1, 3.4),
         Paragraph("Capstone Research Project &nbsp;|&nbsp; Developer", entry),
-        Paragraph("Technologies: Next.js, TypeScript, Prisma, SQLite", meta),
+        Paragraph("Technologies: " + ", ".join(PROFILE["stack"]), meta),
         *bullets(
             [
                 "Developed a web-based system for managing facility service requests",
@@ -195,13 +198,10 @@ def build():
             ]
         ),
         Paragraph("SKILLS", section),
-        Paragraph("Languages: HTML, CSS, JavaScript, TypeScript", skills),
-        Paragraph("Frameworks / Libraries: React.js, Next.js, Tailwind CSS, shadcn/ui", skills),
-        Paragraph("Database: SQLite, Prisma ORM", skills),
-        Paragraph("Tools: Git, GitHub, Vercel", skills),
-        Paragraph(
-            "Other: Responsive Web Design, UI/UX Design, REST API Integration", skills
-        ),
+        *[
+            Paragraph(f'{group["label"]}: {", ".join(group["items"])}', skills)
+            for group in PROFILE["skills"]
+        ],
         Paragraph("REFERENCES", section),
         Paragraph("Character references available upon request.", body),
     ]

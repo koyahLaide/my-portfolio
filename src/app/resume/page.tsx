@@ -2,13 +2,7 @@ import Image from "next/image";
 import { Mail, MapPin, FileDown, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-
-const skills = {
-  "Frontend": ["React", "JavaScript", "HTML", "CSS", "Tailwind CSS"],
-  "Backend": ["Node.js", "SQLite3", "REST APIs"],
-  "Tools": ["Git/GitHub", "VS Code", "Figma", "npm"],
-  "Learning": ["TypeScript", "Python", "PostgreSQL"],
-};
+import { profile } from "@/data/profile";
 
 const experience = [
   {
@@ -39,7 +33,7 @@ const experience = [
     period: "2023 – Present",
     bullets: [
       "Developed HRIS Data Dashboard with Node.js, SQLite3, and API integration",
-      "Building CvSU Facility Services System with React for university maintenance requests",
+      "Building the CvSU Facility Services System with Next.js, TypeScript, and Prisma",
       "Deployed personal portfolio website with dark mode, animations, and responsive design",
     ],
   },
@@ -82,7 +76,7 @@ const projects: ResumeProject[] = [
   },
   {
     title: "CvSU Facility Services and Maintenance Request System",
-    tech: "Next.js, TypeScript, Prisma, SQLite",
+    tech: profile.stack.join(", "),
     desc: "A capstone ticketing system for CvSU's General Services Office, with four role-based dashboards, a 7-stage request workflow, personnel scheduling, and an in-app assistant.",
     links: [{ href: "https://cvsu-facility-system.vercel.app", label: "Demo", kind: "live" }],
   },
@@ -119,29 +113,29 @@ export default function Resume() {
             <Image src="/application.jpg" alt="Nickolaide Panaligan" fill sizes="96px" className="object-cover" />
           </div>
           <div className="space-y-2 flex-1">
-            <h1 className="text-3xl font-bold">Nickolaide Andrey Panaligan</h1>
-            <p className="text-lg text-primary font-medium">Frontend Developer | 4th Year IT Student</p>
+            <h1 className="text-3xl font-bold">{profile.displayName}</h1>
+            <p className="text-lg text-primary font-medium">{profile.headline}</p>
             <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
               <span className="flex items-center gap-1.5">
                 <Mail className="h-4 w-4" />
-                panaligannickolaideandrey18@gmail.com
+                {profile.email}
               </span>
               <span className="flex items-center gap-1.5">
                 <MapPin className="h-4 w-4" />
                 Philippines
               </span>
               <a
-                href="https://github.com/koyahLaide"
+                href={profile.github}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-1.5 hover:text-primary transition-colors"
               >
-                github.com/koyahLaide
+                {profile.githubHandle}
               </a>
             </div>
           </div>
           <Button asChild className="gap-2 shrink-0">
-            <a href="/Panaligan_Nickolaide_Frontend_Developer_CV.pdf" download>
+            <a href={profile.cvPath} download>
               <FileDown className="h-4 w-4" />
               Download CV
             </a>
@@ -152,7 +146,7 @@ export default function Resume() {
         <div>
           <h2 className="text-xl font-bold mb-3 border-b border-border pb-2">About Me</h2>
           <p className="text-muted-foreground leading-relaxed">
-            I am a 4th-year IT student specializing in frontend development. I build responsive and user-friendly web applications using React and modern web technologies. I am currently working on real-world systems and continuously improving my skills to become a professional frontend developer. I love turning ideas into clean, functional interfaces that people enjoy using.
+            {profile.summary}
           </p>
         </div>
 
@@ -160,11 +154,11 @@ export default function Resume() {
         <div>
           <h2 className="text-xl font-bold mb-3 border-b border-border pb-2">Skills</h2>
           <div className="grid sm:grid-cols-2 gap-4">
-            {Object.entries(skills).map(([category, items]) => (
-              <div key={category}>
-                <h3 className="text-sm font-semibold text-primary mb-2">{category}</h3>
+            {profile.skills.map((group) => (
+              <div key={group.label}>
+                <h3 className="text-sm font-semibold text-primary mb-2">{group.label}</h3>
                 <div className="flex flex-wrap gap-2">
-                  {items.map((skill) => (
+                  {group.items.map((skill) => (
                     <span key={skill} className="px-3 py-1 text-sm bg-muted rounded-lg border border-border">
                       {skill}
                     </span>

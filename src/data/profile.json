@@ -1,0 +1,48 @@
+{
+  "name": "Nickolaide Andrey G. Panaligan",
+  "displayName": "Nickolaide Andrey Panaligan",
+  "initials": "NAP",
+  "role": "Frontend Developer",
+  "headline": "Frontend Developer | 4th Year IT Student",
+  "email": "panaligannickolaideandrey18@gmail.com",
+  "phone": "(+63) 956 147 7530",
+  "location": "Trece Martires City, Cavite, Philippines",
+  "github": "https://github.com/koyahLaide",
+  "githubHandle": "github.com/koyahLaide",
+  "portfolio": "https://nickolaide-portfolio.vercel.app/",
+  "cvPath": "/Panaligan_Nickolaide_Frontend_Developer_CV.pdf",
+  "seoDescription": "Frontend Developer and 4th Year IT Student building responsive web applications with Next.js, TypeScript, Prisma, and SQLite.",
+  "summary": "4th-year Information Technology student with a strong focus on frontend web development. Experienced in building responsive, user-friendly web applications with Next.js, TypeScript, Prisma, and SQLite. Passionate about improving UI/UX and continuously developing real-world coding skills.",
+  "stack": ["Next.js", "TypeScript", "Prisma", "SQLite"],
+  "skills": [
+    {
+      "label": "Languages",
+      "items": ["HTML", "CSS", "JavaScript", "TypeScript"]
+    },
+    {
+      "label": "Frameworks / Libraries",
+      "items": ["React.js", "Next.js", "Tailwind CSS", "shadcn/ui"]
+    },
+    {
+      "label": "Database",
+      "items": ["SQLite", "Prisma ORM"]
+    },
+    {
+      "label": "Tools",
+      "items": ["Git", "GitHub", "Vercel"]
+    },
+    {
+      "label": "Other",
+      "items": ["Responsive Web Design", "UI/UX Design", "REST API Integration"]
+    }
+  ],
+  "featuredSkills": {
+    "Next.js": "App Router, server components, routing",
+    "TypeScript": "Typed components, interfaces, safe refactors",
+    "React.js": "Components, hooks, state management",
+    "Tailwind CSS": "Utility-first styling, responsive design",
+    "Prisma ORM": "Schema design, migrations, typed queries",
+    "SQLite": "Relational data modelling and SQL",
+    "Git": "Branching, review, collaboration"
+  }
+}
