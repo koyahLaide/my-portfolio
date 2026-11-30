@@ -186,7 +186,7 @@ def build():
         ),
         Spacer(1, 3.4),
         Paragraph("Capstone Research Project &nbsp;|&nbsp; Developer", entry),
-        Paragraph("Technologies: HTML, CSS, JavaScript, React.js, MySQL", meta),
+        Paragraph("Technologies: Next.js, TypeScript, Prisma, SQLite", meta),
         *bullets(
             [
                 "Developed a web-based system for managing facility service requests",
